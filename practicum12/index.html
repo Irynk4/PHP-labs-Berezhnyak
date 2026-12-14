@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Вікторина з таймером</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+<main class="quiz">
+    <h1>Вікторина: веб-технології</h1>
+
+    <section class="panel">
+        <!-- Фіксовані width/height - вимога Canvas-варіанта -->
+        <canvas id="timer" width="200" height="200" role="img" aria-label="Таймер відповіді"></canvas>
+
+        <p id="progress" class="muted">Натисніть «Старт», щоб почати</p>
+        <h2 id="question"></h2>
+        <div id="answers" class="answers"></div>
+        <p id="feedback" class="feedback" aria-live="polite"></p>
+
+        <div class="controls">
+            <button type="button" id="start">Старт</button>
+            <button type="button" id="pause" disabled>Пауза</button>
+            <button type="button" id="stop" disabled>Стоп</button>
+            <button type="button" id="next" hidden>Далі</button>
+        </div>
+        <p class="muted">Відповідати можна мишею або клавішами 1-4.</p>
+    </section>
+
+    <section class="panel">
+        <h2>Збережені результати</h2>
+        <ol id="results" class="results"></ol>
+        <button type="button" id="clear">Очистити</button>
+    </section>
+</main>
+<script src="script.js"></script>
+</body>
+</html>

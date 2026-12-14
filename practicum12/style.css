@@ -1,0 +1,17 @@
+* { box-sizing: border-box; }
+body { margin: 0; font-family: system-ui, sans-serif; background: #f2f4f7; color: #1f2933; }
+.quiz { max-width: 560px; margin: 0 auto; padding: 16px; }
+h1 { font-size: 1.5rem; text-align: center; }
+h2 { font-size: 1.15rem; }
+.panel { background: #fff; border-radius: 12px; padding: 20px; margin-bottom: 16px; text-align: center; }
+.muted { color: #66717e; font-size: 0.9rem; }
+.answers { display: grid; gap: 8px; }
+button { padding: 10px 16px; border: 1px solid #c5ccd5; border-radius: 8px; background: #fff; color: inherit; font: inherit; cursor: pointer; }
+button:hover:not(:disabled) { background: #eef2f7; }
+button:disabled { cursor: default; opacity: 0.6; }
+.answers button.correct { background: #d9f2db; border-color: #2f7d32; opacity: 1; }
+.answers button.wrong { background: #fbdcdc; border-color: #c62828; opacity: 1; }
+.feedback { min-height: 1.4em; font-weight: 600; }
+.controls { display: flex; flex-wrap: wrap; gap: 8px; justify-content: center; }
+.results { text-align: left; }
+[hidden] { display: none; }
